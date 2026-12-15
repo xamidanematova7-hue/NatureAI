@@ -19,7 +19,7 @@ st.set_page_config(
     initial_sidebar_state="collapsed"
 )
 
-MODEL_PATH = Path("models/bird_forest_model.keras")
+MODEL_PATH = Path("bird_forest_model.keras")
 CLASSES = ["Bird", "Forest"]
 
 TEST_ACCURACY = 100.0
